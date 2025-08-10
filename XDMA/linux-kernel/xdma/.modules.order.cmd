@@ -1,0 +1,1 @@
+cmd_/home/doula/project/dma_ip_drivers/XDMA/linux-kernel/xdma/modules.order := {   echo /home/doula/project/dma_ip_drivers/XDMA/linux-kernel/xdma/xdma.ko; :; } | awk '!x[$$0]++' - > /home/doula/project/dma_ip_drivers/XDMA/linux-kernel/xdma/modules.order
